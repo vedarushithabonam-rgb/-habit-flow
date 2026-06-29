@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "backend": "npx json-server --watch backend/db.json --port 3000",
+    "frontend": "npm --prefix frontend run dev"
+  },
+  "devDependencies": {
+    "json-server": "^1.0.0-beta.3"
+  }
+}
